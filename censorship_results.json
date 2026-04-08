@@ -1,0 +1,88 @@
+{
+  "characteristic_profile": {
+    "r_shell": 0.8808808808808809,
+    "u_freeze": 2.3653182890390996,
+    "gamma_freeze": 0.1787396158963137,
+    "c_eff_at_shell": 0.17809074921895912
+  },
+  "null_geodesics": {
+    "ingoing_time": 13.301999999998067,
+    "ingoing_affine": 1.420237025007126,
+    "ingoing_reached": true,
+    "outgoing_time": 13.304999999998065,
+    "outgoing_affine": 1.4203350794711747,
+    "outgoing_reached": true
+  },
+  "principal_symbol": {
+    "cone_core": 0.07159373407730742,
+    "cone_shell": 0.17809074921895912,
+    "cone_vacuum": 0.9990066309800726
+  },
+  "escape_rate": {
+    "log_lifetime_beta10": 7.264556137974468,
+    "log_lifetime_beta100": 12.194561256232292
+  },
+  "global_hyperbolicity": {
+    "gamma_min": 0.17809074921895912,
+    "gamma_max": 0.999999954863392,
+    "is_globally_hyperbolic": true
+  },
+  "deep_freeze": [
+    {
+      "beta_0": 1.0,
+      "u_max": 3.737339,
+      "gamma_core": 0.07159373407730742,
+      "r_shell": 0.8831060130617635,
+      "escape_rate": 0.0013714738639262344,
+      "log10_lifetime": 2.8628124642977086
+    },
+    {
+      "beta_0": 10.0,
+      "u_max": 28.37339,
+      "gamma_core": 0.001242160013768098,
+      "r_shell": 2.179529772907726,
+      "escape_rate": 5.438058334955256e-08,
+      "log10_lifetime": 7.264556137974468
+    },
+    {
+      "beta_0": 100.0,
+      "u_max": 274.7339,
+      "gamma_core": 1.3248768070295903e-05,
+      "r_shell": 3.3422823456248056,
+      "escape_rate": 6.389086144101336e-13,
+      "log10_lifetime": 12.194561256232292
+    },
+    {
+      "beta_0": 1000.0,
+      "u_max": 2738.339,
+      "gamma_core": 1.3335999681684296e-07,
+      "r_shell": 4.494699452981092,
+      "escape_rate": 6.4947724700953276e-18,
+      "log10_lifetime": 17.18743605886546
+    },
+    {
+      "beta_0": 10000.0,
+      "u_max": 27374.39,
+      "gamma_core": 1.3344770195112865e-09,
+      "r_shell": 5.646104247116014,
+      "escape_rate": 6.505456068989033e-23,
+      "log10_lifetime": 22.186722251554002
+    }
+  ],
+  "penrose_dictionary": {
+    "r_shell": 0.8808808808808809,
+    "surface_gravity": 0.29104375177275443,
+    "hawking_temperature": 0.046321051750644444,
+    "mass": 32.39191320247776,
+    "gamma_at_shell": 0.17809074921895912,
+    "area": 9.750889431733778,
+    "c_eff_at_shell": 0.17809074921895912,
+    "u_freeze": 2.3653182890390996
+  },
+  "theorem_verification": {
+    "part_a": true,
+    "part_b": true,
+    "part_c": true,
+    "part_d": true
+  }
+}
